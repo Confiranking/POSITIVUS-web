@@ -50,9 +50,7 @@ export default function Footer() {
                 event.target.reset();
 
 
-                setTimeout(() => {
-                    setTextButton("Subscribe to news")
-                }, 4000);
+                
 
             }
 

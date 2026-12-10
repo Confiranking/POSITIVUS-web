@@ -43,8 +43,9 @@ export default function Services() {
                             <div > <p className=" font-[500] bg-[#B9FF66]   rounded-[7px] text-lg md:text-2xl p-2 w-fit">Search engine</p>
                                 <p className="bg-[#B9FF66]   rounded-[7px] text-lg md:text-2xl p-2 w-fit">optimization</p></div>
 
-                            <div className="flex gap-5 items-center ">
-                                <div className=" bg-[#191A23] rounded-full p-2"><Image className="z-[-1] " src={Arrow1} alt="up arrow" /></div>
+                            <div className="flex gap-2 items-center ">
+                                <div className=" bg-[#191A23] rounded-full p-2">
+                                    <Image className="z-[-1] " src={Arrow1} alt="up arrow" /></div>
                                 <p>Learn more </p></div>
                         </div>
 
@@ -66,7 +67,7 @@ export default function Services() {
                             <div> <p className="bg-[#ffff]   text-lg md:text-2xl p-2 rounded-[7px] w-fit ">pay-per  click</p>
                                 <p className="bg-[#ffff] rounded-[7px] text-lg md:text-2xl p-2 w-fit">advertising</p></div>
 
-                            <div className="flex gap-5 items-center ">
+                            <div className="flex gap-2 items-center ">
                                 <div className=" bg-[#191A23] rounded-full p-2"><Image className="z-[-1] " src={Arrow1} alt="up arrow" /></div>
                                 <p>Learn more </p></div>
                         </div>
@@ -89,7 +90,7 @@ export default function Services() {
                                 <p className="bg-[#ffff]  w-fit rounded-[7px] text-lg md:text-2xl p-2">marketing</p>
                             </div>
 
-                            <div className="flex gap-5 items-center ">
+                            <div className="flex gap-2 items-center ">
                                 <div className=" color-black bg-[#ffff] rounded-full p-2"><Image className="z-[-1] " src={ArrowBlack} alt="up arrow" /></div>
                                 <p className="text-white ">Learn more </p></div>
                         </div>
@@ -111,7 +112,7 @@ export default function Services() {
                             <div> <p className="bg-[#B9FF66] text-lg md:text-2xl p-2 rounded-[7px] w-fit">Email</p>
                                 <p className="bg-[#B9FF66] text-lg md:text-2xl p-2 runded-[7px] w-fit ">marketing</p></div>
 
-                            <div className="flex gap-5 items-center ">
+                            <div className="flex gap-2 items-center ">
                                 <div className=" bg-[#191A23] rounded-full p-2"><Image className="z-[-1] " src={Arrow1} alt="up arrow" /></div>
                                 <p>Learn more </p></div>
                         </div>
@@ -135,7 +136,7 @@ export default function Services() {
                             <div> <p className="bg-[#ffff] text-lg md:text-2xl p-2 rounded-[7px] w-fit">Content</p>
                                 <p className="bg-[#ffff] text-lg md:text-2xl p-2 rounded-[7px] w-fit">Creation</p></div>
 
-                            <div className="flex gap-5 items-center ">
+                            <div className="flex gap-2 items-center ">
                                 <div className=" bg-[#191A23] rounded-full p-2"><Image className="z-[-1] " src={Arrow1} alt="up arrow" /></div>
                                 <p>Learn more </p></div>
                         </div>
@@ -159,9 +160,9 @@ export default function Services() {
                             <div> <p className="bg-[#B9FF66] text-lg md:text-2xl p-2 rounded-[7px] w-fit ">Analytics and </p>
                                 <p className="bg-[#B9FF66] text-lg md:text-2xl p-2 rounded-[7px] w-fit">Tracking</p></div>
 
-                            <div className="flex gap-5 items-center ">
+                            <div className="flex gap-2 items-center ">
                                 <div className=" bg-[#ffff] rounded-full p-2"><Image className="z-[-1] " src={ArrowBlack} alt="up arrow" /></div>
-                                <p>Learn more </p></div>
+                                <p className="text-white">Learn more </p></div>
                         </div>
 
 
