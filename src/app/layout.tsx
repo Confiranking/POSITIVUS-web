@@ -29,7 +29,7 @@ export const metadata: Metadata = {
 
     images: [
       {
-        url: '/Icon.svg',
+        url: 'https://positivus-web-seven.vercel.app/Icon.svg',
         width: 1200,
         height: 630,
       },
