@@ -86,7 +86,7 @@ export default function Navbar() {
         <div className="w-full max-w-full  mx-auto  pt-9 lg:pt-13 fixed bg-white z-50">
 
 
-            <nav className="  flex items-center justify-between px-6 md:px-20  lg:px-20 text-lg z-50 ">
+            <nav className="  flex items-center justify-between px-6 md:px-10  lg:px-20 text-lg z-50 ">
                 <Image src={Logo} alt="logo-image" className=" " />
 
                 <div className={`${Space.className}  flex gap-10  items-center xl:flex hidden min-[1032px]:hidden  text-lg`}>
