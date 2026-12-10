@@ -18,7 +18,7 @@ import companyLogo6 from "@/app/Images/Company logo (6).png"
 export default function Hero() {
 
     return (
-        <section id="hero" className="w-full max-w-full mx-auto px-8 md:px-20 pt-35 md:pt-45">
+        <section id="hero" className="w-full max-w-full mx-auto px-8 md:px-10 pt-35 md:pt-45">
 
             <div className={`${Space.className} flex  flex-col md:flex-row justify-between md:items-center self-center `}>
                 <div className="  flex flex-col  gap-8.5">
